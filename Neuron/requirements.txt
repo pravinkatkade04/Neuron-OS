@@ -1,0 +1,12 @@
+google-genai
+SpeechRecognition
+pyaudio
+pyautogui
+edge-tts
+pygame
+python-dotenv
+psutil
+pyperclip
+pillow
+
+playwright

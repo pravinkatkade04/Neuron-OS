@@ -1,0 +1,26 @@
+[2026-12-28 00:10:38] youtube_search: popular song
+[2026-12-28 00:10:42] play_video: 1
+[2026-12-28 00:11:21] control_volume: down
+[2026-12-28 00:12:36] control_volume: up
+[2026-12-28 00:13:07] youtube_search: music
+[2026-12-28 00:13:16] play_video: 1
+[2026-12-28 00:13:48] press_keys: playpause
+[2026-12-28 00:14:12] press_keys: playpause
+[2026-12-28 00:15:01] open_app: Opened chrome (chrome.exe)
+[2026-12-28 00:15:38] press_keys: win+d
+[2026-12-28 00:16:30] open_app: Opened explorer (explorer.exe)
+[2026-12-28 00:25:56] open_app: Opened chrome (chrome.exe)
+[2026-12-28 00:26:20] youtube_search: YouTube
+[2026-12-28 00:26:28] play_video: 1
+[2026-12-28 00:27:09] press_keys: playpause
+[2026-12-28 00:27:37] search_web: during the song song
+[2026-12-28 00:28:02] youtube_search: Durender song
+[2026-12-28 00:28:06] play_video: 1
+[2026-12-28 00:28:32] press_keys: playpause
+[2026-12-28 00:28:54] press_keys: playpause
+[2026-12-28 00:29:12] press_keys: playpause
+[2026-12-28 00:29:28] press_keys: playpause
+[2026-12-28 00:29:47] control_volume: up
+[2026-12-28 00:30:08] control_volume: up
+[2026-12-28 00:30:27] control_volume: down
+[2026-12-28 00:30:50] control_volume: down
